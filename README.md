@@ -59,7 +59,7 @@ cp .env.example .env
 --
 
 ## 🎬 Demo Video
-[▶️ Watch Demo on Google Drive](https://drive.google.com/file/d/YOUR_FILE_ID/view)
+[▶️ Watch Demo on Google Drive](https://drive.google.com/file/d/1r59IDpdTMBx7ZVW-zLNFeIsfuuHyO5Ca/view?usp=drive_link)
 
 --
 
