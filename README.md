@@ -28,22 +28,41 @@ contacts with zero manual effort.
 ## 🛠️ Tech Stack
 Python | Pandas | smtplib | schedule | Streamlit | Jinja2 | dotenv
 
-## 📁 Folder Structure
-[See folder structure above]
+--
 
 ## ⚙️ Setup
-```bash
+bash
 git clone https://github.com/YOUR_USERNAME/email-automation-reminder-system
 cd email-automation-reminder-system
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env
-# Edit .env with your details (or keep DRY_RUN=True)
---
-## 📸 Screenshots
 
 --
+# Edit .env with your details (or keep DRY_RUN=True)
+
+
+--
+
+
+## 📸 Screenshots
+
+![Dashboard](outputs/dashboard1.png)
+![Dashboard](outputs/dashboard2.png)
+![Dashboard](outputs/dashboard3.png)
+![Dashboard](outputs/dashboard4.png)
+![Dashboard](outputs/dashboard5.png)
+![Dashboard](outputs/dashboard6.png)
+![Dashboard](outputs/dashboard7.png)
+
+--
+
+## 🎬 Demo Video
+[▶️ Watch Demo on Google Drive](https://drive.google.com/file/d/YOUR_FILE_ID/view)
+
+--
+
 ## 🎓 Learning Outcomes
 Email automation with Python smtplib
 CSV data processing with pandas
